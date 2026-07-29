@@ -6,7 +6,7 @@ on Render, and able to retrain itself on data a user uploads through the browser
 
 - **Live UI:** https://cifar-ui.onrender.com/
 - **Live API (Swagger):** https://cifar-api-92xq.onrender.com/`/docs`
-- **Video demo:** TODO YouTube Demo
+- **Video demo:** https://youtu.be/jn76Z10oAj8?si=5VYbmIn_KEiHNtVy  YouTube Demo
 - **Repo:** https://github.com/h-mutumwinka/Summative_MLPipeline_CIFAR-MLOPS.git
 
 ---
