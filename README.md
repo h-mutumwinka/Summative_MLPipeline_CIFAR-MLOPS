@@ -23,10 +23,15 @@ This project focuses on building a full MLOps pipeline to serve, monitor, and co
 
 | Metric | Vanilla CNN | 
 |---|---|---|
+
 | Accuracy | 77.95% | 
+
 | Loss | 65.83% |
-| Precision (macro) | 78.36% | 
+
+| Precision (macro) | 78.36% |
+
 | Recall (macro) | 77.95%| 
+
 | F1 (macro) | 77.89% | 
 
 The optimised model uses data augmentation, batch normalisation, dropout, L2 weight decay,
