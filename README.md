@@ -6,10 +6,10 @@ on Render, and able to retrain itself on data a user uploads through the browser
 
 > **TODO before submitting:** replace every `TODO` in this file with your real links and numbers.
 
-- **Live UI:** TODO
-- **Live API (Swagger):** TODO `/docs`
+- **Live UI:** https://cifar-ui.onrender.com/
+- **Live API (Swagger):** https://cifar-api-92xq.onrender.com/`/docs`
 - **Video demo:** TODO (YouTube)
-- **Repo:** TODO
+- **Repo:** https://github.com/h-mutumwinka/Summative_MLPipeline_CIFAR-MLOPS.git
 
 ---
 
