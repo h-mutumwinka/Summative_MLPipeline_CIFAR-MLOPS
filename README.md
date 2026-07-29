@@ -43,7 +43,7 @@ these and exists to quantify what they are worth.
 ## Repository layout
 
 ```
-Summative_MLPipeline/
+Summative_MLPipeline_CIFAR-MLOPS/
 ├── README.md
 ├── requirements.txt
 ├── Dockerfile              
