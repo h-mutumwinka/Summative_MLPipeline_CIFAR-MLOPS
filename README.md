@@ -172,20 +172,6 @@ docker compose up -d --scale api=5
 locust -f locustfile.py --host http://localhost:8080 --headless -u 100 -r 10 -t 60s --csv results_5
 ```
 
-Read the numbers out of `results_N_stats.csv` and fill in:
-
-| Containers | Users | RPS | Median (ms) | p95 (ms) | Max (ms) | Failures |
-|---|---|---|---|---|---|---|
-| 1 | 100 | TODO | TODO | TODO | TODO | TODO |
-| 3 | 100 | TODO | TODO | TODO | TODO | TODO |
-| 5 | 100 | TODO | TODO | TODO | TODO | TODO |
-
-> TODO — write two or three sentences on what happened. Did throughput scale linearly with
-> containers, or did it flatten out? If it flattened, what became the bottleneck: CPU on the
-> host, nginx, or the model's own inference time? Say what you would change to serve more
-> traffic.
-
----
 
 ## API reference
 
