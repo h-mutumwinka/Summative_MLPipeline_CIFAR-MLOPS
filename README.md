@@ -85,7 +85,7 @@ Summative_MLPipeline/
 ### 1. Local, without Docker
 
 ```bash
-git clone TODO && cd Summative_MLPipeline
+git clone https://github.com/h-mutumwinka/Summative_MLPipeline_CIFAR-MLOPS.git && cd Summative_MLPipeline_CIFAR-MLOPS
 python -m venv .venv && source .venv/bin/activate    # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
