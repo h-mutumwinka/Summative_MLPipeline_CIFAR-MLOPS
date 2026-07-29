@@ -4,11 +4,9 @@ An end-to-end image classification system: a CNN trained offline on CIFAR-10, se
 behind a FastAPI service, driven from a Streamlit UI (with a sleek dark mode design), containerised with Docker, deployed
 on Render, and able to retrain itself on data a user uploads through the browser.
 
-> **TODO before submitting:** replace every `TODO` in this file with your real links and numbers.
-
 - **Live UI:** https://cifar-ui.onrender.com/
 - **Live API (Swagger):** https://cifar-api-92xq.onrender.com/`/docs`
-- **Video demo:** TODO (YouTube)
+- **Video demo:** TODO YouTube Demo
 - **Repo:** https://github.com/h-mutumwinka/Summative_MLPipeline_CIFAR-MLOPS.git
 
 ---
@@ -22,16 +20,14 @@ This project focuses on building a full MLOps pipeline to serve, monitor, and co
 
 ## Results
 
-TODO — fill in from the notebook after training.
 
-| Metric | Vanilla CNN | Optimised CNN |
+| Metric | Vanilla CNN | 
 |---|---|---|
-| Accuracy | TODO | TODO |
-| Top-5 accuracy | TODO | TODO |
-| Loss | TODO | TODO |
-| Precision (macro) | TODO | TODO |
-| Recall (macro) | TODO | TODO |
-| F1 (macro) | TODO | TODO |
+| Accuracy | 77.95% | 
+| Loss | 65.83% |
+| Precision (macro) | 78.36% | 
+| Recall (macro) | 77.95%| 
+| F1 (macro) | 77.89% | 
 
 The optimised model uses data augmentation, batch normalisation, dropout, L2 weight decay,
 Adam with a `ReduceLROnPlateau` schedule, and early stopping. The vanilla model uses none of
@@ -45,36 +41,36 @@ these and exists to quantify what they are worth.
 Summative_MLPipeline/
 ├── README.md
 ├── requirements.txt
-├── Dockerfile              one image, two roles (API / UI)
-├── docker-compose.yml      nginx + N api replicas + ui — used for the load test
-├── nginx.conf              load balancer, re-resolves Docker DNS so --scale works
-├── render.yaml             Render blueprint (two services, one persistent disk)
-├── locustfile.py           flood test
+├── Dockerfile              
+├── docker-compose.yml      
+├── nginx.conf              
+├── render.yaml             
+├── locustfile.py           
 │
 ├── notebook/
-│   └── cifar10_mlops.ipynb     acquisition, EDA, preprocessing, training, evaluation
+│   └── cifar10_mlops.ipynb     
 │
 ├── src/
-│   ├── config.py           every path and hyperparameter, all env-overridable
-│   ├── preprocessing.py    pickle loading, scaling, augmentation, zip/image decoding
-│   ├── model.py            architecture, training callbacks, 6-metric evaluation
-│   ├── prediction.py       the single-image prediction path the API calls
-│   ├── database.py         SQLite: uploaded images + retrain run history
-│   ├── retrain.py          the fast retraining job on uploaded images
-│   └── api.py              FastAPI service
+│   ├── config.py           
+│   ├── preprocessing.py    
+│   ├── model.py            
+│   ├── prediction.py       
+│   ├── database.py         
+│   ├── retrain.py          
+│   └── api.py              
 │
 ├── app/
-│   └── streamlit_app.py    Dark-mode UI: Status / Insights / Predict / Retrain
+│   └── streamlit_app.py    
 │
 ├── scripts/
-│   └── train.py            train the initial model from the CLI
+│   └── train.py            
 │
 ├── data/
-│   ├── train/train         CIFAR-10 pickles
+│   ├── train/train         
 │   ├── test/test
 │   └── meta
 └── models/
-    └── cifar10_model.keras     the served model (created by training)
+    └── cifar10_model.keras     
 ```
 
 ---
@@ -202,10 +198,3 @@ Interactive docs at `/docs`.
 
 ---
 
-## Video demo
-
-TODO — YouTube link.
-
-Camera on. Show, in this order: the prediction working on an image whose class you can say
-out loud; the Insights page and your three interpretations; uploading a single image in the Retrain tab; pressing
-retrain; the run appearing in the history with its before/after metrics.
